@@ -1,0 +1,1547 @@
+fileFormatVersion: 2
+guid: 3b5f6693afe0a3d448bcf5cc8893e774
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7883054479267181689
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_0
+  - first:
+      213: -8993599031126397965
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_1
+  - first:
+      213: 1137664816193654024
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_2
+  - first:
+      213: 3145943204439680908
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_3
+  - first:
+      213: -7373255647685401934
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_4
+  - first:
+      213: -5873901603105654407
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_5
+  - first:
+      213: -6701481968517096866
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_6
+  - first:
+      213: -6439494527057841115
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_7
+  - first:
+      213: 4297245869616275395
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_8
+  - first:
+      213: -8063608603798459630
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_9
+  - first:
+      213: -4391546220090515323
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_10
+  - first:
+      213: -948108517776730667
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_11
+  - first:
+      213: -5244230635482248851
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_12
+  - first:
+      213: -1740179843325189078
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_13
+  - first:
+      213: -7488517382818767756
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_14
+  - first:
+      213: -279357781873705168
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_15
+  - first:
+      213: -3233286194352394688
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_16
+  - first:
+      213: 7472082676895765146
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_17
+  - first:
+      213: -8467918664875039823
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_18
+  - first:
+      213: 3555387841107859933
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_19
+  - first:
+      213: -3426116095624077378
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_20
+  - first:
+      213: 2430556979926873072
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_21
+  - first:
+      213: -620785547289231438
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_22
+  - first:
+      213: 3520470063985383502
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_23
+  - first:
+      213: 233933461023089419
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_24
+  - first:
+      213: 1316095876362341898
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_25
+  - first:
+      213: -7028035590103110136
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_26
+  - first:
+      213: 3285817340471692117
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_27
+  - first:
+      213: -2388406587725307465
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_28
+  - first:
+      213: 4084212981084565107
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_29
+  - first:
+      213: -5834899205860074134
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_30
+  - first:
+      213: -8071478614499808671
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_31
+  - first:
+      213: 7282041771191294015
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_32
+  - first:
+      213: 2488116426791850629
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_33
+  - first:
+      213: 2989124387748765344
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_34
+  - first:
+      213: -727326333217292443
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_35
+  - first:
+      213: 9035635828819185780
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_36
+  - first:
+      213: 7637888120611963435
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_37
+  - first:
+      213: 748449549758281658
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_38
+  - first:
+      213: -7829695133822900764
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_39
+  - first:
+      213: -473526696809534268
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_40
+  - first:
+      213: 1263899226805869769
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_41
+  - first:
+      213: -8013235664315441536
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_42
+  - first:
+      213: -1918294910208507727
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_43
+  - first:
+      213: 149890525610078188
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_44
+  - first:
+      213: -4822837376510089049
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_45
+  - first:
+      213: -2292691009235407802
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_46
+  - first:
+      213: -1489197558207436010
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_47
+  - first:
+      213: -7346483706907668537
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_48
+  - first:
+      213: -4969984855174910568
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_49
+  - first:
+      213: 4450497425291814942
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_50
+  - first:
+      213: 6107551306209619629
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_51
+  - first:
+      213: 2057875247176429503
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_52
+  - first:
+      213: -7096002951546210546
+    second: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 25
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 309
+        width: 56
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b4a32a7b3c99290800000000000000
+      internalID: -7883054479267181689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 352
+        width: 52
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fbe961d451503380800000000000000
+      internalID: -8993599031126397965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 352
+        width: 53
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80dceaa6f1cc9cf00800000000000000
+      internalID: 1137664816193654024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 309
+        width: 52
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c876e203da2a8ab20800000000000000
+      internalID: 3145943204439680908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 352
+        width: 53
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2a199bd0feca990800000000000000
+      internalID: -7373255647685401934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 309
+        width: 50
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9793a4dfc95bb7ea0800000000000000
+      internalID: -5873901603105654407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 352
+        width: 53
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a5ad5d7ad8ff2a0800000000000000
+      internalID: -6701481968517096866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 309
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52435a578d152a6a0800000000000000
+      internalID: -6439494527057841115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 352
+        width: 53
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf1ef2c952e2ab30800000000000000
+      internalID: 4297245869616275395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 309
+        width: 47
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b2fca92be481090800000000000000
+      internalID: -8063608603798459630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 352
+        width: 53
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580abc0faf71e03c0800000000000000
+      internalID: -4391546220090515323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 309
+        width: 50
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5556d8354a7d2f0800000000000000
+      internalID: -948108517776730667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 352
+        width: 55
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d690cdba500c837b0800000000000000
+      internalID: -5244230635482248851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 309
+        width: 53
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24ae4107a3a9d7e0800000000000000
+      internalID: -1740179843325189078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 266
+        width: 65
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47cdfbebd11731890800000000000000
+      internalID: -7488517382818767756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 265
+        width: 57
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f3d26d3958f1cf0800000000000000
+      internalID: -279357781873705168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 265
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e6370465f0123d0800000000000000
+      internalID: -3233286194352394688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 226
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92d8b81b9b22b760800000000000000
+      internalID: 7472082676895765146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 226
+        width: 60
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b32939d6d8eb7a80800000000000000
+      internalID: -8467918664875039823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 265
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd91afb7766475130800000000000000
+      internalID: 3555387841107859933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 265
+        width: 57
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf1419309df370d0800000000000000
+      internalID: -3426116095624077378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 219
+        width: 49
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f333e212b21bb120800000000000000
+      internalID: 2430556979926873072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_22
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 219
+        width: 53
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bff02475d68267f0800000000000000
+      internalID: -620785547289231438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_23
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 222
+        width: 58
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e48de36fed83bd030800000000000000
+      internalID: 3520470063985383502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_24
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 175
+        width: 52
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03eb5d4e391f3300800000000000000
+      internalID: 233933461023089419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_25
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 176
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e0fe00a36b34210800000000000000
+      internalID: 1316095876362341898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_26
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 176
+        width: 48
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ee91fedd6677e90800000000000000
+      internalID: -7028035590103110136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_27
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 222
+        width: 58
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b42af4671999d20800000000000000
+      internalID: 3285817340471692117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_28
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 219
+        width: 53
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b12e6fdcdcaaded0800000000000000
+      internalID: -2388406587725307465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_29
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 175
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ea594311a0ea830800000000000000
+      internalID: 4084212981084565107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_30
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 176
+        width: 56
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d508e3616460fa0800000000000000
+      internalID: -5834899205860074134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_31
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 176
+        width: 55
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16aa392f6f85cff80800000000000000
+      internalID: -8071478614499808671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_32
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 176
+        width: 54
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38d963b8620f0560800000000000000
+      internalID: 7282041771191294015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_33
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 119
+        width: 55
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5821eb225b0978220800000000000000
+      internalID: 2488116426791850629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_34
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 119
+        width: 54
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aed8392bc08b7920800000000000000
+      internalID: 2989124387748765344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_35
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 119
+        width: 49
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fbbc0bd8408e5f0800000000000000
+      internalID: -727326333217292443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_36
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 119
+        width: 39
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4705f88d9e6056d70800000000000000
+      internalID: 9035635828819185780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_37
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 120
+        width: 38
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22804747ca3ff960800000000000000
+      internalID: 7637888120611963435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_38
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 119
+        width: 52
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab7b4a966e6036a00800000000000000
+      internalID: 748449549758281658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_39
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 119
+        width: 55
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5a1e062c5575390800000000000000
+      internalID: -7829695133822900764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_40
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 72
+        width: 53
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cce0056af1bd69f0800000000000000
+      internalID: -473526696809534268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_41
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 72
+        width: 54
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc97ad76a54a8110800000000000000
+      internalID: 1263899226805869769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_42
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 72
+        width: 56
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e9cf68e944bc090800000000000000
+      internalID: -8013235664315441536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_43
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 72
+        width: 55
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0059651f8d065e0800000000000000
+      internalID: -1918294910208507727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_44
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 72
+        width: 54
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef6f2e83a4841200800000000000000
+      internalID: 149890525610078188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_45
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 72
+        width: 54
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8a3a365f6d11db0800000000000000
+      internalID: -4822837376510089049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_46
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 72
+        width: 53
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64caace9ca9be20e0800000000000000
+      internalID: -2292691009235407802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_47
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 18
+        width: 57
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61baaaef5be455be0800000000000000
+      internalID: -1489197558207436010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_48
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 18
+        width: 59
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cfc29dedfb0c0a90800000000000000
+      internalID: -7346483706907668537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_49
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 18
+        width: 56
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d6a383b11170bb0800000000000000
+      internalID: -4969984855174910568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_50
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 18
+        width: 56
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e182f4c14d753cd30800000000000000
+      internalID: 4450497425291814942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_51
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 19
+        width: 57
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daee816cd8162c450800000000000000
+      internalID: 6107551306209619629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_52
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 19
+        width: 56
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf250c52aa0f8c10800000000000000
+      internalID: 2057875247176429503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_53
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 18
+        width: 55
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07f6fb69eee58d90800000000000000
+      internalID: -7096002951546210546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_0: -7883054479267181689
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_1: -8993599031126397965
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_10: -4391546220090515323
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_11: -948108517776730667
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_12: -5244230635482248851
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_13: -1740179843325189078
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_14: -7488517382818767756
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_15: -279357781873705168
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_16: -3233286194352394688
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_17: 7472082676895765146
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_18: -8467918664875039823
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_19: 3555387841107859933
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_2: 1137664816193654024
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_20: -3426116095624077378
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_21: 2430556979926873072
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_22: -620785547289231438
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_23: 3520470063985383502
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_24: 233933461023089419
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_25: 1316095876362341898
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_26: -7028035590103110136
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_27: 3285817340471692117
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_28: -2388406587725307465
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_29: 4084212981084565107
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_3: 3145943204439680908
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_30: -5834899205860074134
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_31: -8071478614499808671
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_32: 7282041771191294015
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_33: 2488116426791850629
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_34: 2989124387748765344
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_35: -727326333217292443
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_36: 9035635828819185780
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_37: 7637888120611963435
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_38: 748449549758281658
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_39: -7829695133822900764
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_4: -7373255647685401934
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_40: -473526696809534268
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_41: 1263899226805869769
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_42: -8013235664315441536
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_43: -1918294910208507727
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_44: 149890525610078188
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_45: -4822837376510089049
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_46: -2292691009235407802
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_47: -1489197558207436010
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_48: -7346483706907668537
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_49: -4969984855174910568
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_5: -5873901603105654407
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_50: 4450497425291814942
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_51: 6107551306209619629
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_52: 2057875247176429503
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_53: -7096002951546210546
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_6: -6701481968517096866
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_7: -6439494527057841115
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_8: 4297245869616275395
+      2D-Fantasy-Golems-Sprite-Sheets3-removebg-preview_9: -8063608603798459630
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
